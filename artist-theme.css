@@ -34,7 +34,7 @@ figcaption{margin-top:8px;font-size:.88rem;line-height:1.6}
   *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
 
-/* Current-page marker: a restrained steel highlight in the global navigation */
+/* Current-page marker: a restrained metal highlight in the global navigation */
 nav a[aria-current="page"]{
   color:#fff;
   background:linear-gradient(180deg,rgba(171,188,211,.19),rgba(94,111,136,.09));
