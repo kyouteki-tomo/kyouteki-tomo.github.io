@@ -44,7 +44,7 @@
 *{box-sizing:border-box}
 body{background:radial-gradient(ellipse at 50% -18%,rgba(120,137,160,.22),transparent 48%),linear-gradient(180deg,#090b0f,#111720 54%,#080a0e);color:var(--text);letter-spacing:.012em}
 header,main,footer{width:min(1120px,100%);margin:0 auto;padding-left:clamp(18px,4vw,42px);padding-right:clamp(18px,4vw,42px)}
-header{position:relative;isolation:isolate;overflow:hidden;padding-top:22px!important;padding-bottom:38px!important;border-bottom:1px solid rgba(177,192,213,.22);background-image:linear-gradient(90deg,rgba(5,7,10,.96) 0%,rgba(5,7,10,.83) 44%,rgba(5,7,10,.48) 100%),linear-gradient(0deg,rgba(5,7,10,.82),transparent 65%),url("https://i.ytimg.com/vi/2vKtx7vkwpA/hqdefault.jpg");background-size:cover;background-position:center 38%}
+header{position:relative;isolation:isolate;overflow:hidden;padding-top:22px!important;padding-bottom:38px!important;border-bottom:1px solid rgba(177,192,213,.22);background-image:linear-gradient(90deg,rgba(5,7,10,.96) 0%,rgba(5,7,10,.83) 44%,rgba(5,7,10,.48) 100%),linear-gradient(0deg,rgba(5,7,10,.82),transparent 65%);background-size:cover;background-position:center 38%}
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 28px!important;padding:10px 13px;border:1px solid rgba(184,195,211,.22);background:rgba(10,13,18,.78);backdrop-filter:blur(8px)}
 nav a{display:inline-block;padding:7px 10px!important;color:#dce3ed!important;font-size:.91rem;text-decoration:none!important;font-weight:650}
 nav a:hover{background:rgba(176,190,210,.13);color:#fff!important}
@@ -148,7 +148,7 @@ main .spec-board li:before{content:"";position:absolute;left:0;top:14px;bottom:1
 @media(max-width:560px){main .spec-board{grid-template-columns:1fr;gap:8px}main .spec-board li{min-height:60px;padding:14px 15px 14px 19px}}
 </style>
 
-<link rel="preconnect" href="https://i.ytimg.com">
+
 <link rel="preload" as="image" href="./assets/images/hero_back.jpg" fetchpriority="high">
 
 <style id="kyouteki-armor-feature-v1">
@@ -223,6 +223,7 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
 <style id="kyouteki-run6-header-background">header{background-image:linear-gradient(135deg,rgba(20,27,37,.94),rgba(7,10,15,.97))!important}</style>
 
 <style id="kyouteki-run7-real-photo-visibility">body main section.page-masthead>img.masthead-art,body main .gallery-feature-hero>img,body main .video-feature-hero>img{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;opacity:1!important;visibility:visible!important;filter:none!important;transform:none!important;object-fit:cover!important;object-position:center 38%!important;z-index:0!important}body main section.page-masthead,body main .gallery-feature-hero,body main .video-feature-hero{position:relative!important;isolation:isolate!important;overflow:hidden!important;background:#10151d!important}body main .page-masthead:before,body main .gallery-feature-hero:after,body main .video-feature-hero:after{z-index:1!important}body main .page-masthead>span,body main .page-masthead h2,body main .page-masthead p,body main .page-masthead .masthead-rule,body main .gallery-feature-copy,body main .video-feature-copy{position:relative!important;z-index:2!important}body main .home-hero>img{opacity:1!important;filter:none!important;transform:none!important}body main .home-hero:after{background:linear-gradient(90deg,rgba(3,5,8,.76),rgba(3,5,8,.42) 42%,rgba(3,5,8,.04)),linear-gradient(0deg,rgba(3,5,8,.42),transparent 62%)!important}.yt-build-card img,.video-card img{display:block!important;opacity:1!important;visibility:visible!important;filter:none!important;transform:none!important;object-fit:cover!important;object-position:center!important;background:#10151d!important}.keep-word{white-space:nowrap!important;word-break:keep-all!important}</style>
+<style id="kyouteki-run7-background-source-cleanup">.page-masthead,.video-feature-hero,.gallery-feature-hero{background-image:none!important}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">本文へスキップ</a>
