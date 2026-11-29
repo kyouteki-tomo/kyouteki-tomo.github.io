@@ -235,7 +235,7 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
 <section class="page-masthead">
 <img class="masthead-art" src="./assets/images/materials_pad.jpg" alt="塗装前の実物防具パッド表面" loading="eager" fetchpriority="high" decoding="async" width="732" height="836">
 <span class="masthead-art-note">MATERIAL PHOTO / VERIFIED</span><span>MATERIAL STUDY / REAL COMPONENTS</span><h2>THE MATERIALS<br>DEFINE THE FORM.</h2><p><span class="keep-word">実物</span>アメリカンフットボール防具と本革ライダース。素材そのものの存在感を記録。</p><div class="masthead-rule"><i>FOOTBALL GEAR</i><i>GENUINE LEATHER</i><i>GUNMETAL / SILVER</i></div></section>
-<section class="panel material-index"><span class="editorial-eyebrow">MATERIAL INDEX / 05 ELEMENTS</span><h2>作品を形づくる要素</h2><ul class="spec-board"><li>マッドマックス2を思わせる世界観</li><li><span class="keep-word">実物</span>のアメリカンフットボール用防具</li><li>本革<span class="keep-word">ライダースジャケット</span></li><li>ガンメタル＆シルバーを基調とした仕上がり</li><li class="material-note">背景はCG合成の場合があります。着用している鎧と本革ライダースジャケットは<span class="keep-word">実物です</span></li></ul><p lang="en">A Mad Max 2-inspired visual style, real American football protective gear, a genuine leather motorcycle jacket and a gunmetal-and-silver finish. Backgrounds may be CGI-composited; the worn armor and jacket are real physical items.</p></section>
+<section class="panel material-index"><span class="editorial-eyebrow">MATERIAL INDEX / 05 ELEMENTS</span><h2>作品を形づくる要素</h2><ul class="spec-board"><li>マッドマックス2を思わせる世界観</li><li>実物のアメリカンフットボール用防具</li><li><span class="keep-word">本革ライダースジャケット</span></li><li>ガンメタル＆シルバーを基調とした仕上がり</li><li class="material-note">背景はCG合成の場合があります。着用している鎧と本革ライダースジャケットは実物です</li></ul><p lang="en">A Mad Max 2-inspired visual style, real American football protective gear, a genuine leather motorcycle jacket and a gunmetal-and-silver finish. Backgrounds may be CGI-composited; the worn armor and jacket are real physical items.</p></section>
 <section class="material-photo-note" aria-labelledby="material-photo-title"><span class="editorial-eyebrow">PHOTO ARCHIVE / VERIFIED SOURCES</span><h2 id="material-photo-title">素材写真について</h2><p>素材写真は、<span class="keep-word">実物</span>写真の確認と掲載準備が完了したものだけを掲載します。未確認の画像は公開ページに表示しません。</p><span class="material-review-status"><i aria-hidden="true"></i> Only verified source material is included in this archive.</span></section>
 <section class="panel">
 <h2 class="material-video-heading">素材の<span class="keep-word">実物</span>を映像で確認・MATERIAL STUDY</h2>
@@ -431,6 +431,18 @@ body main .keep-word{white-space:nowrap!important;word-break:keep-all!important}
 /* Keep the fifth specification readable as a full-width note, including its final emphasis. */
 body main .material-index .spec-board li.material-note{grid-column:1/-1;justify-content:flex-start;min-height:68px;padding-right:48px!important;line-height:1.7}
 @media(max-width:650px){body main .material-index .spec-board li.material-note{grid-column:1;min-height:64px;padding-right:42px!important}}
+</style>
+<style id="kyouteki-run10-material-inline-flow">
+/* Material list entries use normal text flow; reserve the top-right index marker. */
+body main .material-index .spec-board li{display:block!important;min-width:0!important;min-height:76px!important;padding:16px 58px 16px 18px!important;line-height:1.7!important;white-space:normal!important;word-break:normal!important;overflow-wrap:normal!important}
+body main .material-index .spec-board li:after{right:14px!important;top:12px!important}
+body main .material-index .spec-board li .keep-word{white-space:nowrap!important;word-break:keep-all!important}
+body main .material-index .spec-board li.material-note{grid-column:1/-1!important;min-height:68px!important;padding:14px 52px 14px 18px!important}
+@media(max-width:900px){
+ body main .material-index .spec-board{grid-template-columns:1fr!important}
+ body main .material-index .spec-board li{min-height:64px!important;padding:14px 58px 14px 18px!important}
+ body main .material-index .spec-board li.material-note{grid-column:1!important;min-height:64px!important;padding:14px 48px 14px 18px!important}
+}
 </style>
 </body>
 </html>

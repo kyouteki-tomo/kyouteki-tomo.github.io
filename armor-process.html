@@ -254,8 +254,8 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
     <section class="panel">
       <h2>製作の特徴</h2>
       <ul class="spec-board">
-        <li><span class="keep-word">実物</span>のアメリカンフットボール用防具を活かした表現</li>
-        <li>本革<span class="keep-word">ライダースジャケット</span><span class="keep-word">との組み合わせ</span></li>
+        <li>実物のアメリカンフットボール用防具を活かした表現</li>
+        <li><span class="keep-word">本革ライダースジャケット</span>との組み合わせ</li>
         
       </ul>
     </section>
@@ -467,6 +467,11 @@ body main .keep-word{white-space:nowrap!important;word-break:keep-all!important}
 /* Preserve complete Japanese phrase units in the two compact armor specification chips. */
 body main .spec-board li{justify-content:flex-start;line-height:1.7;word-break:normal;overflow-wrap:normal}
 body main .spec-board li .keep-word{white-space:nowrap;word-break:keep-all}
+</style>
+<style id="kyouteki-run10-armor-inline-flow">
+/* Restore ordinary inline Japanese text flow in the two armor feature chips. */
+body main .spec-board li{display:block!important;align-content:initial!important;line-height:1.7!important;white-space:normal!important;word-break:normal!important;overflow-wrap:normal!important}
+body main .spec-board li .keep-word{white-space:nowrap!important;word-break:keep-all!important}
 </style>
 </body>
 </html>
