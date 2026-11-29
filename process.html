@@ -283,7 +283,7 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
 <div class="process-step-copy"><span class="process-step-label">FEATURE / FINISH & ATMOSPHERE</span><h2>ガンメタル＆シルバーの表情</h2><p>ガンメタルとシルバーを基調とした仕上がりです。背景はCG合成の場合がありますが、着用している鎧と革ジャンは実物です。</p><p lang="en">The project combines real protective gear and a genuine leather jacket in a distinctive gunmetal-and-silver look. Backgrounds may be CGI-composited; the worn armor and leather jacket are real physical items.</p></div>
 </section>
   <section class="panel">
-    <h2>作品の背景を映像で見る｜THE PROJECT ON FILM</h2>
+    <h2>作品の背景を映像で見る・THE PROJECT ON FILM</h2>
     <p>完成した作品の印象や背景を、公開済み映像からご覧いただけます。画像はYouTube公開映像のプレビューであり、独自撮影の作品写真ではありません。</p>
     <div class="yt-build-grid">
       <article class="yt-build-card"><a href="https://www.youtube.com/watch?v=tilIlpzKp8A" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/tilIlpzKp8A/hqdefault.jpg" alt="実物素材を紹介するYouTube公開映像のサムネイル" loading="lazy" width="480" height="360" decoding="async"><div><h3>REAL MATERIALS</h3><p>素材の構成を紹介する映像</p></div></a></article>
@@ -300,7 +300,7 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
         <li><strong>素材：</strong>実物のアメリカンフットボール用防具と本革ライダースジャケット。</li>
         <li><strong>作品の特徴：</strong>実物素材の質感と、独自のシルエット。</li>
         <li><strong>着用スタイル：</strong>本革ライダースと実物素材を組み合わせた着用型コスチューム。</li>
-        <li><strong>仕上がり：</strong>ガンメタルとシルバーを基調とした手作業の表現。</li>
+        <li><strong>仕上がり：</strong>実物素材の質感を活かした外観。</li>
         <li><strong>完成・着用記録：</strong>実物のコスチュームと背景演出を区別して紹介。</li>
       </ol>
       <p>素材の詳細は<a href="./materials.html">素材・構成</a>、パーツと工程の補足は<a href="./armor-process.html">鎧の詳細工程</a>、公開映像は<a href="./videos.html">動画一覧</a>をご覧ください。</p>
@@ -340,5 +340,44 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
 <div class="footer-links"><a href="./index.html">ホーム</a><a href="./gallery.html">作品アーカイブ</a><a href="./videos.html">映像</a><a href="./index.html#inquiry-form">お問い合わせ</a><a href="https://www.youtube.com/channel/UCCShMqMWqt1xPwbJxNoCTzQ" target="_blank" rel="noopener noreferrer">YouTube</a></div>
 <p class="footer-copy">© 2026 KYOUTEKI TOMO. All rights reserved.</p>
 </footer>
+<style id="kyouteki-2026-11-29-third-pass">
+/* Lower-page mastheads: override legacy declarations with a more specific selector. */
+body main section.page-masthead>img.masthead-art{
+ opacity:.24!important;
+ filter:blur(14px) brightness(.88) contrast(1.02) saturate(.58)!important;
+ transform:scale(1.10)!important;
+}
+body main section.page-masthead:before{
+ background:linear-gradient(90deg,rgba(5,7,11,.78) 0%,rgba(5,7,11,.62) 56%,rgba(5,7,11,.36) 100%),linear-gradient(0deg,rgba(5,7,11,.55),rgba(5,7,11,.08) 78%)!important;
+}
+@media(max-width:650px){
+ body main section.page-masthead>img.masthead-art{opacity:.20!important;filter:blur(13px) brightness(.84) saturate(.5)!important}
+ body main section.page-masthead:before{background:linear-gradient(0deg,rgba(5,7,11,.82) 0%,rgba(5,7,11,.62) 65%,rgba(5,7,11,.34) 100%)!important}
+}
+/* Homepage: restore the real armor silhouette while diffusing the thumbnail lettering. */
+body main .home-hero>img{
+ opacity:.94!important;
+ filter:blur(7px) brightness(1.02) contrast(1.08) saturate(.88)!important;
+ transform:scale(1.08)!important;
+ object-position:center 35%!important;
+}
+body main .home-hero:after{
+ background:linear-gradient(90deg,rgba(3,5,8,.91) 0%,rgba(3,5,8,.66) 42%,rgba(3,5,8,.12) 100%),linear-gradient(0deg,rgba(3,5,8,.58),rgba(3,5,8,.04) 62%)!important;
+}
+@media(max-width:650px){
+ body main .home-hero>img{opacity:.92!important;filter:blur(7px) brightness(1.02) contrast(1.06) saturate(.84)!important;object-position:62% center!important}
+ body main .home-hero:after{background:linear-gradient(0deg,rgba(3,5,8,.94) 0%,rgba(3,5,8,.58) 54%,rgba(3,5,8,.12) 100%)!important}
+}
+/* Mobile typography: keep Japanese compounds intact and avoid splitting English navigation labels. */
+@media(max-width:650px){
+ header nav a{font-size:.56rem!important;letter-spacing:0!important;white-space:nowrap!important;word-break:keep-all!important;padding-inline:2px!important}
+ .page-masthead h1{font-size:clamp(1.12rem,4.6vw,1.48rem)!important;line-height:1.45!important;word-break:keep-all!important;line-break:strict;text-wrap:balance}
+ .page-masthead h2,.armor-feature h2,.process-step-copy h2,.panel h2,.material-video-heading{font-size:clamp(.92rem,3.8vw,1.16rem)!important;line-height:1.5!important;word-break:keep-all!important;line-break:strict;text-wrap:balance}
+ .cta{font-size:clamp(.68rem,3vw,.82rem)!important;letter-spacing:0!important;white-space:nowrap!important;padding-inline:9px!important}
+}
+/* Right-size the embedded form frame; allow extra room on narrow screens. */
+.form-embed iframe{height:1140px!important;min-height:1140px!important}
+@media(max-width:650px){.form-embed iframe{height:1580px!important;min-height:1580px!important}}
+</style>
 </body>
 </html>
