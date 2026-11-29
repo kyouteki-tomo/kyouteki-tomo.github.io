@@ -365,6 +365,31 @@ body>header{padding-bottom:clamp(18px,3vw,30px)!important}
 .home-hero:after{background:linear-gradient(90deg,rgba(3,5,8,.985) 0%,rgba(3,5,8,.91) 46%,rgba(3,5,8,.72) 100%),linear-gradient(0deg,rgba(3,5,8,.88),rgba(3,5,8,.28) 72%,rgba(3,5,8,.2))!important}
 @media(max-width:650px){.home-hero:after{background:linear-gradient(0deg,rgba(3,5,8,.97) 0%,rgba(3,5,8,.82) 62%,rgba(3,5,8,.48) 100%)!important}}
 </style>
+
+<style id="kyouteki-home-visual-balance-v1">
+/* Let the real armor still read clearly while preserving strong copy contrast. */
+.home-hero>img{
+  opacity:.96!important;
+  filter:contrast(1.08) saturate(.86)!important;
+  object-position:center 34%;
+}
+.home-hero:after{
+  background:
+    linear-gradient(90deg,rgba(3,5,8,.90) 0%,rgba(3,5,8,.66) 38%,rgba(3,5,8,.16) 100%),
+    linear-gradient(0deg,rgba(3,5,8,.58),rgba(3,5,8,.08) 58%,rgba(3,5,8,.04))!important;
+}
+.home-hero-copy{max-width:740px}
+.home-hero .home-kicker{color:#e0e7f0}
+.home-hero p{max-width:540px;text-shadow:0 2px 16px rgba(0,0,0,.8)}
+.home-hero .cta{box-shadow:0 8px 26px rgba(0,0,0,.32)}
+@media(max-width:650px){
+  .home-hero>img{object-position:62% center}
+  .home-hero:after{
+    background:linear-gradient(0deg,rgba(3,5,8,.94) 0%,rgba(3,5,8,.62) 52%,rgba(3,5,8,.16) 100%)!important;
+  }
+}
+</style>
+
 </head>
 <body>
 <a class="skip-link" href="#main-content">本文へスキップ</a>
