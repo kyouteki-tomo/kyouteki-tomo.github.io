@@ -326,8 +326,8 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
 
 <section class="panel">
 <h2>動画で作品を見る｜See the Armor in Motion</h2>
-<p>ギャラリーに掲載する写真の確認が完了するまで、公開済みの製作・着用動画をご覧いただけます。</p>
-<p lang="en">While the photo gallery is being reviewed, explore the published build and wearing videos.</p>
+<p>掲載写真はすべて内容を確認した実物作品の写真です。各カードから、対応する公開済み動画をご覧いただけます。</p>
+<p lang="en">All gallery photos have been reviewed and show the real project. Each video card opens its corresponding published film.</p>
 <p><a class="cta" href="https://www.youtube.com/channel/UCCShMqMWqt1xPwbJxNoCTzQ?sub_confirmation=1" target="_blank" rel="noopener noreferrer">強敵ともをチャンネル登録・Subscribe</a> <a href="./videos.html">動画一覧を見る｜Watch videos</a></p>
 </section>
 
@@ -461,6 +461,50 @@ header{background-image:linear-gradient(135deg,rgba(20,27,37,.94),rgba(7,10,15,.
  .home-hero>img{filter:contrast(1.06) saturate(.88)!important;object-position:70% 34%!important}
  .home-hero:after{background:linear-gradient(0deg,rgba(3,5,8,.82),rgba(3,5,8,.36) 55%,rgba(3,5,8,.06))!important}
  .yt-build-card img,.video-card img{max-height:440px!important;filter:none!important;opacity:1!important}
+}
+</style>
+
+<style id="kyouteki-run8-final-visual-and-copy">
+/* Run 8: remove accumulated blur/darkening overrides; restore verified project photography. */
+body main section.page-masthead>img.masthead-art{
+  display:block!important;opacity:.82!important;visibility:visible!important;
+  filter:none!important;transform:none!important;mask-image:none!important;-webkit-mask-image:none!important;
+  object-fit:cover!important;object-position:center 38%!important;z-index:0!important;
+}
+body main section.page-masthead:before{
+  z-index:1!important;
+  background:linear-gradient(90deg,rgba(5,7,11,.52),rgba(5,7,11,.30) 58%,rgba(5,7,11,.12))!important;
+}
+body main .gallery-feature-hero>img,body main .video-feature-hero>img{
+  display:block!important;opacity:.92!important;visibility:visible!important;
+  filter:none!important;transform:none!important;object-fit:cover!important;object-position:center 38%!important;z-index:0!important;
+}
+body main .gallery-feature-hero:after,body main .video-feature-hero:after{
+  background:linear-gradient(90deg,rgba(4,6,9,.58),rgba(4,6,9,.30) 48%,rgba(4,6,9,.04)),linear-gradient(0deg,rgba(4,6,9,.34),transparent 60%)!important;
+}
+body main .home-hero>img{
+  opacity:1!important;filter:none!important;transform:none!important;object-fit:cover!important;
+}
+body main .home-hero:after{
+  background:linear-gradient(90deg,rgba(3,5,8,.66),rgba(3,5,8,.34) 42%,rgba(3,5,8,.04)),linear-gradient(0deg,rgba(3,5,8,.34),transparent 62%)!important;
+}
+body main .yt-build-card img,body main .video-card img,body main .editorial-card img,
+body main .gallery-card img,body main .material-card img{
+  display:block!important;opacity:1!important;visibility:visible!important;filter:none!important;
+  transform:none!important;object-fit:cover!important;background:#202833!important;
+}
+body main .editorial-card{
+  background:linear-gradient(145deg,rgba(54,66,83,.88),rgba(19,25,34,.96))!important;
+  border-color:rgba(183,198,219,.34)!important;
+}
+body main .spec-board{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;align-items:stretch!important}
+body main .spec-board li{min-width:0!important;overflow-wrap:normal!important;word-break:normal!important;line-break:strict!important;padding:12px 14px!important;line-height:1.65!important}
+body main .keep-word{white-space:nowrap!important;word-break:keep-all!important}
+@media(max-width:650px){
+ body main section.page-masthead>img.masthead-art{opacity:.78!important;object-position:center 34%!important}
+ body main section.page-masthead:before{background:linear-gradient(0deg,rgba(5,7,11,.72),rgba(5,7,11,.30) 62%,rgba(5,7,11,.08))!important}
+ body main .gallery-feature-hero:after,body main .video-feature-hero:after{background:linear-gradient(0deg,rgba(4,6,9,.72),rgba(4,6,9,.28) 58%,rgba(4,6,9,.06))!important}
+ body main .spec-board{grid-template-columns:1fr!important}
 }
 </style>
 </body>
