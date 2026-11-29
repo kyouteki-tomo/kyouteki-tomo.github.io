@@ -348,5 +348,44 @@ body main .home-hero:after{
 .form-embed iframe{height:1140px!important;min-height:1140px!important}
 @media(max-width:650px){.form-embed iframe{height:1580px!important;min-height:1580px!important}}
 </style>
+
+<style id="kyouteki-2026-11-29-fourth-pass">
+/* Remove readable lettering embedded in source thumbnails while retaining a soft silhouette. */
+body main section.page-masthead>img.masthead-art{
+  opacity:.12!important;
+  filter:blur(19px) brightness(.48) contrast(.92) saturate(.34)!important;
+  transform:scale(1.16)!important;
+}
+body main section.page-masthead:before{
+  background:linear-gradient(90deg,rgba(5,7,11,.94) 0%,rgba(5,7,11,.88) 54%,rgba(5,7,11,.68) 100%),linear-gradient(0deg,rgba(5,7,11,.72),rgba(5,7,11,.30) 78%)!important;
+}
+body main .gallery-feature-hero>img{
+  opacity:.84!important;
+  filter:blur(15px) brightness(.52) contrast(.94) saturate(.4)!important;
+  transform:scale(1.14)!important;
+}
+body main .gallery-feature-hero:after{
+  background:linear-gradient(90deg,rgba(4,6,9,.94) 0%,rgba(4,6,9,.78) 48%,rgba(4,6,9,.48) 100%),linear-gradient(0deg,rgba(4,6,9,.72),rgba(4,6,9,.26) 72%)!important;
+}
+/* Use phrase-aware wrapping for Japanese prose and text links on compact/tablet screens. */
+@media(max-width:900px){
+  main p,main li,main a:not(.cta),.footer-links a{
+    word-break:auto-phrase;
+    line-break:strict;
+    overflow-wrap:break-word;
+    text-wrap:pretty;
+  }
+  body main section.page-masthead>img.masthead-art{
+    opacity:.10!important;
+    filter:blur(18px) brightness(.44) saturate(.3)!important;
+  }
+  body main .gallery-feature-hero>img{
+    opacity:.78!important;
+    filter:blur(17px) brightness(.48) saturate(.34)!important;
+  }
+}
+/* Preserve the left edge of portrait-cropped YouTube posters where vertical lettering sits. */
+.video-card img,.yt-build-card img{object-position:18% center!important}
+</style>
 </body>
 </html>
