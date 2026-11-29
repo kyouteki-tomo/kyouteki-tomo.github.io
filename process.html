@@ -267,7 +267,7 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
   <main id="main-content">
 <section class="page-masthead">
 <img class="masthead-art" src="https://i.ytimg.com/vi/EQhcVfGd2kQ/maxresdefault.jpg" alt="手作業による製作記録を紹介するYouTube公開映像のサムネイル" loading="eager" fetchpriority="high" decoding="async" width="1280" height="720">
-<span class="masthead-art-note">PROJECT FILM STILL / YOUTUBE</span><span>THE PROJECT / VISUAL IDENTITY</span><h2>A REAL OBJECT.<br>A CINEMATIC SPIRIT.</h2><p>実物素材の存在感、本革ライダースとの調和、ガンメタルとシルバーが生む独自の表情。完成した作品の世界観を紹介します。</p><div class="masthead-rule"><i>REAL MATERIAL</i><i>WORN SILHOUETTE</i><i>GUNMETAL FINISH</i></div></section>
+<span class="masthead-art-note">PROJECT FILM STILL / YOUTUBE</span><span>THE PROJECT / VISUAL IDENTITY</span><h2>A REAL OBJECT.<br>A CINEMATIC SPIRIT.</h2><p>実物素材の存在感と本革ライダースとの調和。完成した作品の世界観を紹介します。</p><div class="masthead-rule"><i>REAL MATERIAL</i><i>WORN SILHOUETTE</i><i>GUNMETAL FINISH</i></div></section>
     <section class="process-step process-step-editorial">
 <div class="process-step-number" aria-hidden="true">01</div>
 <div class="process-step-copy"><span class="process-step-label">FEATURE / MATERIAL CHARACTER</span><h2>実物素材の存在感</h2><p>実物のアメリカンフットボール用防具が持つ立体感と存在感を、作品の表情として活かしています。</p></div>
@@ -280,7 +280,7 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
 
     <section class="process-step">
 <div class="process-step-number" aria-hidden="true">03</div>
-<div class="process-step-copy"><span class="process-step-label">FEATURE / FINISH & ATMOSPHERE</span><h2>ガンメタル＆シルバーの表情</h2><p>ガンメタルとシルバーを基調とした仕上がりです。背景はCG合成の場合がありますが、着用している鎧と革ジャンは実物です。</p><p lang="en">The project combines real protective gear and a genuine leather jacket in a distinctive gunmetal-and-silver look. Backgrounds may be CGI-composited; the worn armor and leather jacket are real physical items.</p></div>
+<div class="process-step-copy"><span class="process-step-label">FEATURE / FINISH & ATMOSPHERE</span><h2>塗装と表面の仕上げ</h2><p>ガンメタルとシルバーを基調とした仕上がりです。背景はCG合成の場合がありますが、着用している鎧と革ジャンは実物です。</p><p lang="en">The project combines real protective gear and a genuine leather jacket in a distinctive gunmetal-and-silver look. Backgrounds may be CGI-composited; the worn armor and leather jacket are real physical items.</p></div>
 </section>
   <section class="panel">
     <h2>作品の背景を映像で見る・THE PROJECT ON FILM</h2>
@@ -378,6 +378,45 @@ body main .home-hero:after{
 /* Right-size the embedded form frame; allow extra room on narrow screens. */
 .form-embed iframe{height:1140px!important;min-height:1140px!important}
 @media(max-width:650px){.form-embed iframe{height:1580px!important;min-height:1580px!important}}
+</style>
+
+<style id="kyouteki-2026-11-29-fourth-pass">
+/* Remove readable lettering embedded in source thumbnails while retaining a soft silhouette. */
+body main section.page-masthead>img.masthead-art{
+  opacity:.12!important;
+  filter:blur(19px) brightness(.48) contrast(.92) saturate(.34)!important;
+  transform:scale(1.16)!important;
+}
+body main section.page-masthead:before{
+  background:linear-gradient(90deg,rgba(5,7,11,.94) 0%,rgba(5,7,11,.88) 54%,rgba(5,7,11,.68) 100%),linear-gradient(0deg,rgba(5,7,11,.72),rgba(5,7,11,.30) 78%)!important;
+}
+body main .gallery-feature-hero>img{
+  opacity:.84!important;
+  filter:blur(15px) brightness(.52) contrast(.94) saturate(.4)!important;
+  transform:scale(1.14)!important;
+}
+body main .gallery-feature-hero:after{
+  background:linear-gradient(90deg,rgba(4,6,9,.94) 0%,rgba(4,6,9,.78) 48%,rgba(4,6,9,.48) 100%),linear-gradient(0deg,rgba(4,6,9,.72),rgba(4,6,9,.26) 72%)!important;
+}
+/* Use phrase-aware wrapping for Japanese prose and text links on compact/tablet screens. */
+@media(max-width:900px){
+  main p,main li,main a:not(.cta),.footer-links a{
+    word-break:auto-phrase;
+    line-break:strict;
+    overflow-wrap:break-word;
+    text-wrap:pretty;
+  }
+  body main section.page-masthead>img.masthead-art{
+    opacity:.10!important;
+    filter:blur(18px) brightness(.44) saturate(.3)!important;
+  }
+  body main .gallery-feature-hero>img{
+    opacity:.78!important;
+    filter:blur(17px) brightness(.48) saturate(.34)!important;
+  }
+}
+/* Preserve the left edge of portrait-cropped YouTube posters where vertical lettering sits. */
+.video-card img,.yt-build-card img{object-position:18% center!important}
 </style>
 </body>
 </html>
