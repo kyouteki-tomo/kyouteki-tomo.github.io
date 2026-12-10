@@ -426,6 +426,7 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
 </head>
 <body>
 <script>document.documentElement.classList.add('js');</script>
+<div class="kt-progress" aria-hidden="true"></div>
 <a class="skip-link" href="#main-content">本文へスキップ</a>
 <header>
 <div class="site-header-bar">
@@ -461,6 +462,7 @@ footer.kyouteki-footer{margin-top:18px!important;padding-top:26px!important}
 </div>
 <span class="hero-source-note">PROJECT PHOTOGRAPH / VERIFIED ARMOR</span>
 </section>
+<div class="kt-marquee" aria-hidden="true"><div class="kt-marquee-track"><span>REAL ARMOR<i>◆</i>REAL STORY<i>◆</i>HIDDEN ARMOR PROJECT<i>◆</i>KYOUTEKI TOMO<i>◆</i></span><span>REAL ARMOR<i>◆</i>REAL STORY<i>◆</i>HIDDEN ARMOR PROJECT<i>◆</i>KYOUTEKI TOMO<i>◆</i></span></div></div>
 <section class="face-band" aria-label="夕景の横顔" style="position:relative;margin:0 auto 38px;overflow:hidden;border:1px solid rgba(187,199,216,.28);background:#080a0e;box-shadow:0 24px 80px rgba(0,0,0,.48)">
 <img src="./assets/images/hero_profile.jpg" alt="夕景の廃墟に立つ実物鎧の横顔（ケンシロウ コスプレ／Kenshiro cosplay）" width="1672" height="941" loading="lazy" decoding="async" style="display:block;width:100%;height:auto">
 <div style="position:absolute;left:0;right:0;bottom:0;padding:38px clamp(20px,5vw,56px) 20px;background:linear-gradient(0deg,rgba(4,6,9,.88),transparent);color:#eef1f6">
@@ -1038,6 +1040,59 @@ html.js .reveal.is-visible{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
   html.js .reveal{opacity:1!important;transform:none!important}
+}
+</style>
+
+<style id="kyouteki-teaser-v3">
+/* TEASER V3 — cinematic teaser finish layered over REDESIGN V2.
+   Purely presentational: film grain, vignette, hero drift, metal headline,
+   teaser marquee, scroll progress, image hover life. No copy changes. */
+/* ---- film grain + vignette over the whole page ---- */
+main::after{content:"";position:fixed;inset:-40px;z-index:70;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");background-size:240px 240px}
+body::after{content:"";position:fixed;inset:0;z-index:69;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,transparent 58%,rgba(0,0,0,.38) 100%)}
+/* ---- scroll progress (CSS scroll-timeline; hidden where unsupported) ---- */
+.kt-progress{display:none}
+@supports (animation-timeline:scroll()){
+  .kt-progress{display:block;position:fixed;top:0;left:0;right:0;height:2px;z-index:80;transform-origin:0 50%;background:linear-gradient(90deg,var(--v2-bronze),#c8a06a,var(--v2-silver));animation:kt-progress linear both;animation-timeline:scroll(root block)}
+}
+@keyframes kt-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+/* ---- hero: slow cinematic drift on the photograph ---- */
+body main .home-hero>img{animation:kt-hero-drift 30s ease-in-out infinite alternate}
+@keyframes kt-hero-drift{from{transform:scale(1.001)}to{transform:scale(1.07)}}
+/* ---- hero headline: brushed-metal gradient with a slow sheen ---- */
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  body main .home-hero h2{background:linear-gradient(100deg,#f4f6f8 0%,#c3c9cf 34%,#7e868e 50%,#dfe4e9 66%,#f4f6f8 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;filter:drop-shadow(0 10px 30px rgba(0,0,0,.55));animation:kt-sheen 9s ease-in-out infinite alternate}
+}
+@keyframes kt-sheen{from{background-position:0% 0}to{background-position:100% 0}}
+/* ---- primary CTA: light sweep on hover / focus ---- */
+body main .home-hero .cta-primary{position:relative;overflow:hidden}
+body main .home-hero .cta-primary::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);transition:left .6s ease}
+body main .home-hero .cta-primary:hover::after,body main .home-hero .cta-primary:focus-visible::after{left:115%}
+/* ---- teaser marquee under the hero ---- */
+.kt-marquee{width:100vw;margin-left:calc(50% - 50vw);overflow:hidden;border-bottom:1px solid var(--v2-line);background:#0C0F12;padding:13px 0}
+.kt-marquee-track{display:flex;width:max-content;animation:kt-marquee 36s linear infinite}
+.kt-marquee-track span{display:inline-flex;align-items:center;white-space:nowrap;color:#9AA2A9;font-size:.68rem;font-weight:700;letter-spacing:.34em}
+.kt-marquee-track i{font-style:normal;color:var(--v2-bronze);font-size:.5rem;margin:0 26px}
+@keyframes kt-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* ---- photographs breathe on hover ---- */
+.face-band img,.material-editorial__grid img,.armor-feature__visual img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.face-band:hover img{transform:scale(1.03)}
+.material-editorial__grid article{overflow:visible}
+.material-editorial__grid article img{will-change:transform}
+.material-editorial__grid article:hover img{transform:scale(1.02)}
+.armor-feature__visual:hover img{transform:scale(1.02)}
+.yt-build-card img,.video-card img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.yt-build-card:hover img,.video-card:hover img{transform:scale(1.04)}
+/* ---- page scrollbar in the archive palette ---- */
+html{scrollbar-width:thin;scrollbar-color:#5A5148 #0B0D10}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#0B0D10}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#6E6152,#3E3A34);border:2px solid #0B0D10;border-radius:6px}
+@media(prefers-reduced-motion:reduce){
+  body main .home-hero>img,.kt-marquee-track,body main .home-hero h2{animation:none!important}
+  .face-band img,.material-editorial__grid img,.armor-feature__visual img,.yt-build-card img,.video-card img{transition:none!important}
+  .face-band:hover img,.material-editorial__grid article:hover img,.armor-feature__visual:hover img,.yt-build-card:hover img,.video-card:hover img{transform:none!important}
+  body main .home-hero .cta-primary::after{transition:none}
 }
 </style>
 
